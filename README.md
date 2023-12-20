@@ -60,3 +60,4 @@ This dashboard is intended to help you get started with graphing your GitHub Rep
 
 ## Troubleshooting
 It appears some people have reported no data appearing in Grafana. If this is happening to you be sure to check the time range being queried within Grafana to ensure it is using Today's date with current time.
+
